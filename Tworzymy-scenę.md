@@ -5,9 +5,9 @@ Zanim samodzielnie stworzymy swojego Gracza, posługiwać się będziemy gotową
 
 ### Czynności wstępne
 1. otwórz lokalizację dysku sieciowego _acodemia_dane_,
-2. skopiuj cały folder o nazwie **graphics** na swój pulpit (w tym folderze będziesz umieszczać grafikę do projektu gry),
+2. skopiuj cały folder o nazwie **graphics** na swój pulpit,
 3. przejdź do lokalizacji (Twój dysk sieciowy), gdzie jest Twój projekt,
-4. przenieś folder **graphics** z pulpitu do swojego projetu,
+4. przenieś folder **graphics** z pulpitu do swojego projektu,
 5. utwórz folder o nazwie **elixir**,
 1. uruchom Godot Engine,
 2. wybierz opcję **Importuj** i przejdź do lokalizacji, w której zapisany jest Twój projekt,
