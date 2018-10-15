@@ -3,6 +3,15 @@ Ten poziomi gry będzie polegał na zbieraniu przedmiotów umieszczonych na scen
 
 Zanim samodzielnie stworzymy swojego Gracza, posługiwać się będziemy gotową sceną, którą pobierzmy z tego miejsca [Items](https://github.com/jackflower/Acodemia_one/tree/master/graphics/items).
 
+### Czynności wstępne
+uruchom Godot Engine,
+wybierz opcję **Importuj** i przejdź do lokalizacji, w której zapisany jest Twój projekt,
+wczytaj swój projekt,
+
+z menu Scena wybierz Nowa scena.
+
+
+
 ### Magiczny eliksir
 
 
