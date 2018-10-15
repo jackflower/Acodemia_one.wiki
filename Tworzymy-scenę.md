@@ -10,6 +10,7 @@ wczytaj swój projekt,
 
 z menu Scena wybierz Nowa scena.
 
+![Zrzut ekranu](https://github.com/jackflower/Acodemia_one/blob/master/graphics_p/graphics_002.png)
 
 
 ### Magiczny eliksir
