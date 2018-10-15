@@ -1,5 +1,5 @@
 ### Poszukiwacze skarbów
-Ten poziom gry będzie polegał na zbieraniu przedmiotów umieszczonych na scenie. Na scenie umieścimy magiczne mikstury, trucizny, eliksiry, grzyby i wiele, wiele innych rzeczy, które wcześniej zaprojektujemy. Jeśli Graczowi uda się zebrać wszystkie przedmioty w określonym czasie – zaliczy ten poziom gry i będzie mógł przejść do następnego poziomu gry.
+Ten poziom gry będzie polegał na zbieraniu przedmiotów umieszczonych na scenie. Na scenie umieścimy magiczne mikstury, trucizny, eliksiry, grzyby i wiele, wiele innych rzeczy, które wcześniej zaprojektujemy. Jeśli Graczowi uda się zebrać wszystkie przedmioty w określonym czasie – zaliczy ten poziom gry i będzie mógł przejść do następnego.
 
 Zanim samodzielnie stworzymy swojego Gracza, posługiwać się będziemy gotową sceną, którą pobierzmy z dysku sieciowego _acodemia_dane_. Na tym etapie naszej przygody z programowaniem, wielokrotnie będziesz korzystać z gotowych, przygotowanych kompletnych rozwiązań.
 
