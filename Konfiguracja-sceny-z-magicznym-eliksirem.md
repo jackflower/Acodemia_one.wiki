@@ -5,3 +5,7 @@ Nasza scena jest poprawna ale nie została skonfigurowana. Każda scena w **Godo
 
 Najpierw zajmiemy się węzłem **Sprite** - zaznaczmy węzeł Sprite. Po jego wskazaniu okno inspektor wyświetli cechy danego węzła, które będziemy mogli modyfikować. Wczytamy dla węzła **Sprite** grafikę, którą będziemy nazywali teksturą. Na poniższym zrzucie ekranowym widać zaznaczoną opcję.
 
+![Inspector](https://github.com/jackflower/Acodemia_one/blob/master/graphics_p/graphics_007.png)
+
+Rozwijamy listę, wybieramy _wczytaj_ i szukamy w naszym projekcie grafiki. Jest ona w folderze _graphics/items_. Jest to ten folder, który skopiowaliśmy z serwera. Wybieramy interesującą nas grafikę (buteleczka z miksturą). Nasza scena powinna wyświetlić grafikę.
+
