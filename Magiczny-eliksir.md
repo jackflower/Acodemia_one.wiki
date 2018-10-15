@@ -23,4 +23,6 @@ Do projektu została dodana nowa, pusta scena. Uzupełnimy scenę o węzły, kt�
 
 Tak powinna wyglądać prawidłowo zaprojektowana scena:
 
-obrazek
+![Scene Elixir](https://github.com/jackflower/Acodemia_one/blob/master/graphics_p/graphics_006.png)
+
+Jak łatwo zauważyć...
