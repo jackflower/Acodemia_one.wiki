@@ -5,5 +5,21 @@ Przejdź do sceny głównej, której na pierwszych zajęciach _Acodemii_ nadali�
 
 ![Scena main](https://github.com/jackflower/Acodemia_one/blob/master/graphics_p/graphics_012.png)
 
-Wybieramy ikonę zaznaczoną zielonym prostokątem. Za pomocą tej ikony możemy dodawać do scen inne, zaprojektowane przez nas sceny. W naszym przypadku dodamy do sceny **main** scenę 
+Wybieramy ikonę zaznaczoną zielonym prostokątem. Za pomocą tej ikony możemy dodawać do scen inne, zaprojektowane przez nas sceny. W naszym przypadku dodamy do sceny **main** scenę **Player** (znajduje się w folderze _player_) oraz scenę **Elixir** (znajduje się w folderze _elixir_).
+
+![Scena main](https://github.com/jackflower/Acodemia_one/blob/master/graphics_p/graphics_013.png)
+
+Na scenie **main** możemy umieszczać dowolną ilość ampułek z eliksirem (instancji sceny **Elixir**). Można to zrobić na wiele sposobów:
+* za pomocą ikony instancji,
+
+![Instancja](https://github.com/jackflower/Acodemia_one/blob/master/graphics_p/graphics_014.png)
+* przeciągając nazwę sceny z okna System plików,
+* duplikując (skrót CTRL-D)
+* duplikując wybierając tę opcję z menu kontekstowego (prawy przycisk myszy na węźle sceny), który chcemy zduplikować.
+
+### Efekt naszej pracy
+
+![Game](https://github.com/jackflower/Acodemia_one/blob/master/graphics_p/graphics_015.png)
+
+
 
