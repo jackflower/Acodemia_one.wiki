@@ -9,3 +9,18 @@ Wyobraź sobie sytuację, gdy na scenie mamy umieszczone ampułki z magicznym el
 ***
 
 ![Scene Elixir](https://github.com/jackflower/Acodemia_one/blob/master/graphics_p/graphics_010.png)
+
+### Edytujemy kolizję
+
+Zaznaczamy węzeł _CollisionPolygon2D_
+
+![Kolizja](https://github.com/jackflower/Acodemia_one/blob/master/graphics_p/graphics_003.png)
+
+Musimy teraz za pomocą myszy obrysować grafikę ampułki. Za pierwszym razem może to być trudne. Ale za kolejnym będzie coraz łatwiejsze. Godot Engine dostarcza wiele pomocnych funkcji. Będziemy je stopniowo poznawali. Poniżej zrzut ekranowy, na którym został zaznaczony przykładowy obszar kolizji.
+
+ass
+
+sd
+
+
+
