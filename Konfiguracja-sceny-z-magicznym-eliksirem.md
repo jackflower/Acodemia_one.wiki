@@ -7,7 +7,7 @@ Najpierw zajmiemy się węzłem **Sprite** - zaznaczmy węzeł Sprite. Po jego w
 
 ![Inspector](https://github.com/jackflower/Acodemia_one/blob/master/graphics_p/graphics_007.png)
 
-Rozwijamy listę, wybieramy **_wczytaj_** i szukamy w naszym projekcie grafiki. Jest ona w folderze **_graphics/items_**. Jest to ten folder, który skopiowaliśmy z serwera. Wybieramy interesującą nas grafikę (buteleczka z miksturą). Nasza scena powinna wyświetlić grafikę.
+Rozwijamy listę, wybieramy _wczytaj_ i szukamy w naszym projekcie grafiki. Jest ona w folderze **_elixir_**. Jest to ten folder, który skopiowaliśmy z serwera. Wybieramy interesującą nas grafikę (buteleczka z miksturą). Nasza scena powinna wyświetlić grafikę.
 
 ![Scene Elixir](https://github.com/jackflower/Acodemia_one/blob/master/graphics_p/graphics_008.png)
 
