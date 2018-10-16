@@ -22,7 +22,5 @@ Musimy teraz za pomocą myszy obrysować grafikę ampułki. Za pierwszym razem m
 
 Na zajęciach **Acodemii** nauczymy się precyzyjnie zaznaczać kolizje.
 
-sd
-
 
 
