@@ -9,9 +9,7 @@ Zanim samodzielnie stworzymy swojego Gracza, posługiwać się będziemy gotową
 
 ### Czynności wstępne
 1. otwórz lokalizację dysku sieciowego _acodemia_dane_,
-2. skopiuj cały folder o nazwie **graphics** na swój pulpit,
-3. skopiuj cały folder o nazwie **player** na swój pulpit,
-4. przejdź do lokalizacji (Twój dysk sieciowy), gdzie jest Twój projekt,
-4. przenieś folder **graphics** z pulpitu do swojego projektu,
-5. przenieś folder **player** z pulpitu do swojego projektu,
-5. utwórz w swoim projekcie folder o nazwie **elixir**.
+2. skopiuj folder **elixir** i folder **player** do folderu ze swoim projektem.
+
+Umieszczanie w osobnych folderach wszystkich plików danej sceny ułatwi
+
