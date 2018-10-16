@@ -6,7 +6,7 @@ wczytaj swój projekt,
 
 ![Zrzut ekranu](https://github.com/jackflower/Acodemia_one/blob/master/graphics_p/graphics_002.png)
 
-Do projektu została dodana nowa, pusta scena. Uzupełnimy scenę o węzły, które będą jej składowymi.
+Do projektu została dodana nowa, pusta scena. Uzupełnimy scenę o węzły, które będą jej składowymi. Węzły dodajemy posługując się ikoną ze znakiem "+" 
 
 1. dodaj do sceny węzeł główny typu **Area2D**,
 
