@@ -18,7 +18,9 @@ Zaznaczamy węzeł _CollisionPolygon2D_
 
 Musimy teraz za pomocą myszy obrysować grafikę ampułki. Za pierwszym razem może to być trudne. Ale za kolejnym będzie coraz łatwiejsze. Godot Engine dostarcza wiele pomocnych funkcji. Będziemy je stopniowo poznawali. Poniżej zrzut ekranowy, na którym został zaznaczony przykładowy obszar kolizji.
 
-ass
+![Obszar kolizji](https://github.com/jackflower/Acodemia_one/blob/master/graphics_p/graphics_011.png)
+
+Na zajęciach **Acodemii** nauczymy się precyzyjnie zaznaczać kolizje.
 
 sd
 
