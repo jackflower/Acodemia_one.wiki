@@ -1,4 +1,9 @@
+### Zapisujemy scenę
+
+Zanim przystąpimy do konfiguracji sceny zapiszemy ją. Z menu _Scena_ wybieramy _Zapisz Scenę_. Pamiętaj, aby zapisać scenę pod nazwą **Elixir** w folderze **elixir**.
+
 ### Scena Elixir - konfiguracja
+
 ![Scene Elixir](https://github.com/jackflower/Acodemia_one/blob/master/graphics_p/graphics_006.png)
 
 Nasza scena jest poprawna ale nie została skonfigurowana. Każda scena w **Godot Engine** posiada węzeł główny. Dla naszej sceny jest to węzeł typu **Area2D**, który nazwaliśmy **Elixir**. Węzeł ten posiada dwa węzły potomne. Pierwszy z nich to węzeł odpowiadający za kolizję. Zajmiemy się nim na końcu procesu konfiguracji sceny.
