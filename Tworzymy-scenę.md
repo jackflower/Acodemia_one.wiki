@@ -9,7 +9,7 @@ Zanim samodzielnie stworzymy swojego Gracza, posługiwać się będziemy gotową
 
 ### Czynności wstępne
 1. otwórz lokalizację dysku sieciowego _acodemia_dane_,
-2. skopiuj folder **elixir** i folder **player** do folderu ze swoim projektem.
+1. skopiuj folder **elixir** i folder **player** do folderu ze swoim projektem.
 
-Umieszczanie w osobnych folderach wszystkich plików danej sceny ułatwi
+Na zajęciach **_Acodemii_** wszystkie pliki danej sceny będziemy umieszczali w osobnych folderach. Dzięki temu łatwiej będzie kopiować i wymieniać dane między projektami Uczestników zajęć **_Acodemii_**. Przyjmijmy zasadę, że folder, w którym znajdują się pliki danej sceny ma taką samą nazwę jak scena. Dokładniej - sceny będziemy nazywali z dużej litery, a foldery z małej.
 
