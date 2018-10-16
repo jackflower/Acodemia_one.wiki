@@ -31,7 +31,7 @@ Tak powinna wyglądać prawidłowo zaprojektowana scena:
 
 Sceny posiadają określoną strukturę. Mówimy, że scena ma węzeł główny, od którego odchodzą węzły potomne. Taka struktura w informatyce nosi nazwę drzewa. Wyobraź sobie drzewo odwrócone do góry nogami, które posiada główny korzeń, od którego wyrastają gałęzie.
 ***
-Docelowo, na dalszym etapie nauki programowania w środowisku Godot Enginie, będziemy posługiwali się zapisem uproszczonym. Naszą scenę **Eliksir" zapisalibyśmy następująco:
+Docelowo, na dalszym etapie nauki programowania w środowisku Godot Enginie, będziemy posługiwali się zapisem uproszczonym. Naszą scenę **Eliksir** zapisalibyśmy następująco:
 
 Area2D (named Elixir)
 * CollisionPolygon2D
