@@ -5,3 +5,4 @@
 1. [Kolizja](https://github.com/jackflower/Acodemia_tutorials/wiki/Tworzymy-kolizj%C4%99)
 1. [Eliksiry na scenie głównej](https://github.com/jackflower/Acodemia_tutorials/wiki/Eliksiry-na-scenie-g%C5%82%C3%B3wnej)
 1. [Kamień tworzymy scenę](https://github.com/jackflower/Acodemia_tutorials/wiki/Kamie%C5%84---tworzymy-scen%C4%99)
+1. [Konfiguracja sceny z kamieniem](https://github.com/jackflower/Acodemia_tutorials/wiki/Kamie%C5%84---konfiguracja-sceny)
