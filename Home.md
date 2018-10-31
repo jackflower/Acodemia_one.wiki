@@ -1,4 +1,5 @@
 ### Magiczny eliksir
+![Magiczny eliksir](https://github.com/jackflower/Acodemia_tutorials/blob/master/graphics/elixir_blue.png)
 1. [Tworzymy scenę](https://github.com/jackflower/Acodemia_tutorials/wiki/Tworzymy-scen%C4%99)
 1. [Magiczny eliksir](https://github.com/jackflower/Acodemia_tutorials/wiki/Magiczny-eliksir)
 1. [Konfiguracja sceny](https://github.com/jackflower/Acodemia_tutorials/wiki/Konfiguracja-sceny)
