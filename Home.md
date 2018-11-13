@@ -12,3 +12,4 @@
 1. [Kamienie na scenie głównej](https://github.com/jackflower/Acodemia_tutorials/wiki/Kamie%C5%84-dodajemy-do-sceny-g%C5%82%C3%B3wnej)
 ### Animowany szkielet
 ![Animowany szkielet](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/warrior_skeleton_01.png)
+1. https://github.com/jackflower/Acodemia_tutorials/wiki/Animacja
