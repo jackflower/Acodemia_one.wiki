@@ -15,5 +15,7 @@
 1. [Animacja](https://github.com/jackflower/Acodemia_tutorials/wiki/Animacja)
 1. [Animowany Sprite](https://github.com/jackflower/Acodemia_tutorials/wiki/Animowany-Sprite)
 1. [Dodajemy klatki animacji](https://github.com/jackflower/Acodemia_tutorials/wiki/Dodajemy-klatki-animacji)
+1. [Uruchomienie animacji](https://github.com/jackflower/Acodemia_tutorials/wiki/Uruchomienie-animacji)
+
 
 
