@@ -14,6 +14,6 @@
 ![Animowany szkielet](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/warrior_skeleton_01.png)
 1. [Animacja](https://github.com/jackflower/Acodemia_tutorials/wiki/Animacja)
 1. [Animowany Sprite](https://github.com/jackflower/Acodemia_tutorials/wiki/Animowany-Sprite)
-1. [Animacja-dodajemy-klatki-animacji](https://github.com/jackflower/Acodemia_tutorials/wiki/Animacja-%E2%80%90-dodajemy-klatki-animacji)
+1. [Dodajemy klatki animacji](https://github.com/jackflower/Acodemia_tutorials/wiki/Animacja-%E2%80%90-dodajemy-klatki-animacji)
 1. [Uruchomienie animacji](https://github.com/jackflower/Acodemia_tutorials/wiki/Uruchomienie-animacji)
 
