@@ -18,4 +18,3 @@
 1. [Uruchomienie animacji](https://github.com/jackflower/Acodemia_tutorials/wiki/Uruchomienie-animacji)
 
 
-
